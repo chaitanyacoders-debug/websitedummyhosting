@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cirameti Academy</title>
+  <link rel="icon" type="image/png" href="icons/icon2.jpeg">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="container nav-content">
+<div class="logo">
+<a href="#hero" class="logo-text-only">
+  <span class="brand-name">Cirameti</span>
+  <span class="brand-sub">ACADEMY</span>
+</a>
+
+</div>
+
+
+
+    <nav class="desktop-nav">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#hire">Hire From Us</a>
+      <a href="#footer">Contact</a>
+    </nav>
+
+
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="closeMenu()">Home</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#courses" onclick="closeMenu()">Courses</a>
+  <a href="#hire" onclick="closeMenu()">Hire From Us</a>
+  <a href="#footer" onclick="closeMenu()">Contact</a>
+</div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container hero-content">
+    <span class="badge">Global Standard for Careers</span>
+
+    <h1>
+      Empowering Careers Through <br>
+      <span>Reliability</span>
+    </h1>
+
+    <p>
+      Placement-driven programs that turn skills into real careers.
+    </p>
+
+    <div class="hero-buttons">
+       <a href="#courses"><button class="btn-primary">Browse Programs</button></a>
+      <a href="#hire"><button class="btn-secondary">Talent Solutions</button></a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= STANDARD ================= -->
+<section class="standard">
+  <div class="container">
+    <h2>The Cirameti Standard</h2>
+    <p class="subtitle">Quality, reliability & career outcomes</p>
+
+    <div class="standard-grid">
+      <div class="standard-card">
+        <h3>Reliable Hiring</h3>
+        <p>400+ hours of rigorous assessment before certification.</p>
+      </div>
+
+      <div class="standard-card">
+        <h3>Future Ready</h3>
+        <p>Curriculum designed with industry leaders.</p>
+      </div>
+
+      <div class="standard-card">
+        <h3>Lifetime Support</h3>
+        <p>Career coaching that continues after placement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROGRAMS ================= -->
+<section id="courses" class="courses">
+  <div class="container">
+
+    <h2>Courses</h2>
+    <p class="subtitle">Industry-aligned programs designed for real careers</p>
+
+    <!-- ===== PLACEMENT PROGRAMS ===== -->
+    <h3 class="course-category">Placement Programs</h3>
+
+    <div class="course-grid">
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Data Science</h4>
+        <p>Statistics, Python, ML, real-world projects</p>
+        <button>View Curriculum</button>
+      </div>
+
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Data Analyst</h4>
+        <p>SQL, Excel, Power BI, analytics projects</p>
+        <button>View Curriculum</button>
+      </div>
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Full Stack Development</h4>
+        <p>Frontend, backend, APIs, real apps</p>
+        <button>View Curriculum</button>
+      </div>
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Cybersecurity</h4>
+        <p>Security fundamentals, tools & internships</p>
+        <button>View Curriculum</button>
+      </div>
+
+    </div>
+
+    <!-- ===== UPSKILLING PROGRAMS ===== -->
+    <h3 class="course-category">Upskilling Programs</h3>
+
+    <div class="course-grid">
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Generative AI</h4>
+        <p>LLMs, prompts, real-world GenAI use cases</p>
+        <button>View Curriculum</button>
+      </div>
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Cybersecurity (Upskilling)</h4>
+        <p>Advanced security tools & practices</p>
+        <button>View Curriculum</button>
+      </div>
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Programming Languages</h4>
+        <p>Python, Java, C++, problem solving</p>
+        <button>View Curriculum</button>
+      </div>
+
+      <div class="course-card" onclick="openPDF('https://drive.google.com/file/d/1ephfra_WNQv8dI7FxU-DgNLBiwt6AgcJ/view?usp=sharing')">
+        <h4>Agentic AI</h4>
+        <p>AI agents, automation, workflows</p>
+        <button>View Curriculum</button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- about -->
+<section id="about" class="section about-wrapper">
+  <div class="container">
+
+    <!-- Institutional Excellence -->
+    <div class="institutional">
+      <h2>Institutional Excellence</h2>
+      <span class="green-line"></span>
+      <p>
+        Cirameti Academy is more than a school, it’s a launchpad for the next
+        generation of industry leaders.
+      </p>
+    </div>
+
+    <!-- Mission + How We Deliver -->
+    <div class="about-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="about-text">
+        <h3>How We Deliver Industry-Ready Courses</h3>
+
+        <p>
+          At Cirameti Academy, we focus on practical, job-oriented learning.
+          Our programs are designed and delivered by real-time industry experts,
+          ensuring students gain skills that are immediately relevant in the job market.
+        </p>
+
+        <ul class="about-list">
+          <li>Real-Time Expert Trainers from Industry</li>
+          <li>Recorded Classes for Flexible Learning</li>
+          <li>End-to-End Placement Assistance</li>
+          <li>CRT Training (Communication, Aptitude & Interview Skills) – FREE</li>
+          <li>Industry-Standard Internships with Real Projects</li>
+          <li>Minimal Cost, Maximum Career Value</li>
+          <li>Complete Courses Taught by Expert Trainers</li>
+          <li>Updated Curriculum Based on Industry Trends</li>
+        </ul>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+          alt="Industry Ready Learning"
+        />
+
+        <!-- <div class="alumni-badge">
+          <strong>15k+</strong>
+          <span>Certified Alumni</span>
+        </div>
+      </div> -->
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+  <div class="cta-box">
+    <h2>
+      Ready to Begin Your <span>Excellence Journey?</span>
+    </h2>
+
+    <div class="cta-buttons">
+      <a href="#openFooterForm"><button class="btn-primary">Apply For Admission</button></a>
+      <a href="#footer"><button class="btn-secondary">Contact Counselors</button></a>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- ================= HIRE FROM US ================= -->
+<section id="hire" class="hire-section">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="hire-header">
+      <h2>Talent Acquisition</h2>
+      <span class="green-line"></span>
+      <p>
+        Hire pre-vetted, industry-ready talent directly from our graduating cohorts.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="hire-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="hire-content">
+        <h3>Why Hire Cirameti Graduates?</h3>
+
+        <ul class="hire-list">
+          <li>
+            <strong>Project-First Experience</strong>
+            <span>
+              Our students build real-world, production-ready applications as part of their graduation.
+            </span>
+          </li>
+
+          <li>
+            <strong>Pre-Vetted Proficiency</strong>
+            <span>
+              Only the top 15% of learners clear our final technical and practical evaluations.
+            </span>
+          </li>
+
+          <li>
+            <strong>No Placement Fees</strong>
+            <span>
+              We focus on outcomes — companies get access to talent with zero hiring cost.
+            </span>
+          </li>
+
+          <li>
+            <strong>Customized Hiring Support</strong>
+            <span>
+              Talent shortlisting based on your tech stack, domain, and hiring requirements.
+            </span>
+          </li>
+
+          <li>
+            <strong>Industry-Ready Soft Skills</strong>
+            <span>
+              Graduates are trained in communication, teamwork, and interview readiness.
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- RIGHT CTA CARD -->
+      <div class="hire-cta">
+
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c"
+          alt="Hire Industry Ready Talent"
+          class="hire-image"
+        />
+
+        <h4>Looking to Hire Skilled Talent?</h4>
+        <p>
+          Partner with Cirameti Academy to access a curated pool of job-ready professionals.
+        </p>
+
+        <button onclick="openHireForm()">
+          Hire From Cirameti
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="footer">
+  <div class="container footer-grid">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h3>Cirrameti Academy</h3>
+      <p>
+        Global standard for career-ready education.<br>
+        Building industry-ready professionals.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="social-icons">
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+        </a>
+
+        <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+        </a>
+
+        <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174883.png" alt="YouTube">
+        </a>
+        <a href="https://wa.me/916304443883" target="_blank" aria-label="WhatsApp">
+  <img src="https://cdn-icons-png.flaticon.com/512/174/174879.png" alt="WhatsApp">
+      </a>
+      </div>
+    </div>
+
+    <!-- Curriculum -->
+    <div>
+      <h4>Curriculum</h4>
+      <a href="#courses">Courses</a>
+      <a href="#about">Our Methodology</a>
+      <a href="#hire">Hire From Us</a>
+    </div>
+
+    <!-- Contact / CTA -->
+    <div>
+      <h4>Admissions & Partnerships</h4>
+      <p>Connect with our team for admissions or hiring.</p>
+
+      <button class="btn-primary footer-btn" onclick="openFooterForm()">
+        Contact Us
+      </button>
+    </div>
+
+  </div>
+
+  <p class="copyright">
+    © 2024 Cirameti Academy. All rights reserved.
+  </p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("mobileNav").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("mobileNav").classList.remove("active");
+}
+
+function openPDF(pdfPath) {
+  window.open(pdfPath, '_blank');
+}
+
+function openFooterForm() {
+  window.open('https://forms.gle/5G1Zg8dDHmsfnSUf8', '_blank');
+}
+
+
+function openHireForm() {
+  window.open('https://forms.gle/39om2aa9UFvkkCFC7', '_blank');
+}
+</script>
+
+</body>
+</html>
